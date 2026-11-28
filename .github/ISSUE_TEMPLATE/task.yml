@@ -1,0 +1,32 @@
+name: Task
+description: A unit of work within a milestone, with tests and evidence.
+labels: ["type:task"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What this task delivers and why.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Files, hosts or resources this task touches. Mark destructive steps.
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Acceptance criteria, including at least one negative test.
+      value: |
+        - [ ] Positive test:
+        - [ ] Negative test:
+        - [ ] Evidence linked or added under `docs/evidence/`
+    validations:
+      required: true
+  - type: input
+    id: depends-on
+    attributes:
+      label: Depends on
+      placeholder: "#12, #13"
