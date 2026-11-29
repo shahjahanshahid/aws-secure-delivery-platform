@@ -37,7 +37,7 @@ Each criterion is met only when linked evidence exists in `docs/evidence/`.
 | AWS lifecycle | Two clean runs create, verify, and destroy the AWS environment with no orphaned billable resources |
 | Workload identity | A pod can read its own secret and is denied access to another |
 | Observability | Dashboards stay available while the cluster is deliberately broken; an alert fires and its runbook finds the cause |
-| Cost | AWS spend stays under the budget in `docs/cost/budget.md` |
+| Cost | AWS spend stays under the target and guardrails in [ADR-0003](../decisions/ADR-0003-ephemeral-aws-costs.md) |
 
 ## Non-goals
 

@@ -4,7 +4,7 @@ A reproducible, security-focused delivery platform: a small Python service built
 
 ## Status
 
-**Milestone 0: architecture and planning. No infrastructure is deployed yet.**
+**Milestone 0 is complete: architecture, planning and repository controls. No infrastructure is deployed yet.**
 
 Everything below describes the target design. Each capability is marked implemented only when linked evidence exists.
 
@@ -20,6 +20,10 @@ Everything below describes the target design. Each capability is marked implemen
 | Kubernetes and AWS security hardening | Planned (M7) |
 | Observability and incident response | Planned (M8) |
 | Reliability and recovery testing | Planned (M9) |
+
+#### Roadmap
+
+Milestone 1, the Linux lab and automation, is next. Each milestone has a tracking issue, and progress is shown on the [milestones page](https://github.com/shahjahanshahid/aws-secure-delivery-platform/milestones).
 
 ## License
 
