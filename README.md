@@ -10,7 +10,7 @@ Everything below describes the target design. Each capability is marked implemen
 
 | Area | Status |
 | --- | --- |
-| Repository, branch protection, docs CI | In progress (M0) |
+| Repository, branch protection, docs CI | [Implemented (M0)](docs/evidence/2026-12-03-repository-controls.md) |
 | Linux lab and automation (Ansible) | Planned (M1) |
 | Containerized service on K3s with Helm | Planned (M2) |
 | CI security gates (SAST, SCA, DAST, IaC, container, secrets) | Planned (M3) |
