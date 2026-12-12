@@ -1,13 +1,13 @@
 # Control Matrix
 
-Every security control in the platform, the tool that implements it, and its current state. A control is marked in place only when evidence exists; the evidence column links to it once published.
+Every security control in the platform, the tool that implements it, and its current state. A control is marked in place only when evidence exists; its status links to that evidence once published.
 
 | Control | What it prevents or detects | Implementation | Threats | Milestone | Status |
 | --- | --- | --- | --- | --- | --- |
-| Protected `main` branch | Unreviewed or forced changes | GitHub ruleset stored as code, no bypass actors | T-03 | M0 | In place |
-| Required status checks | Merging changes that fail checks | Ruleset requires `markdownlint` (more checks added in M3) | T-03 | M0 | In place |
-| Read-only default workflow token | Workflows writing to the repository by default | Repository Actions setting; explicit per-job permissions | T-14 | M0 | In place |
-| Action pinning | Tampered third-party actions | Actions referenced by full commit SHA | T-04 | M0 | In place |
+| Protected `main` branch | Unreviewed or forced changes | GitHub ruleset stored as code, no bypass actors | T-03 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
+| Required status checks | Merging changes that fail checks | Ruleset requires `markdownlint` (more checks added in M3) | T-03 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
+| Read-only default workflow token | Workflows writing to the repository by default | Repository Actions setting; explicit per-job permissions | T-14 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
+| Action pinning | Tampered third-party actions | Actions referenced by full commit SHA | T-04 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
 | Secret deny rules | Committing state files, keys, or `.env` files | `.gitignore`, tested with decoy files | T-08 | M0 | In place |
 | Secret scanning and push protection | Pushing recognizable secrets | GitHub secret scanning | T-08 | M0 | In place |
 | Dependency and malware alerts | Known vulnerable or malicious packages | Dependabot alerts | — | M0 | In place |
