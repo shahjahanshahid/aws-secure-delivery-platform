@@ -8,11 +8,11 @@ Every security control in the platform, the tool that implements it, and its cur
 | Required status checks | Merging changes that fail checks | Ruleset requires `markdownlint` (more checks added in M3) | T-03 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
 | Read-only default workflow token | Workflows writing to the repository by default | Repository Actions setting; explicit per-job permissions | T-14 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
 | Action pinning | Tampered third-party actions | Actions referenced by full commit SHA | T-04 | M0 | [In place](../evidence/2026-12-03-repository-controls.md) |
-| Secret deny rules | Committing state files, keys, or `.env` files | `.gitignore`, tested with decoy files | T-08 | M0 | In place |
-| Secret scanning and push protection | Pushing recognizable secrets | GitHub secret scanning | T-08 | M0 | In place |
-| Dependency and malware alerts | Known vulnerable or malicious packages | Dependabot alerts | — | M0 | In place |
-| Private vulnerability reporting | Public disclosure of security issues | GitHub private vulnerability reporting, `SECURITY.md` | — | M0 | In place |
-| Admin host hardening | Credential theft from a lost or stolen host | LUKS2 encryption, Secure Boot, key-only SSH on `ops-01` | T-02 | M0 | In place |
+| Secret deny rules | Committing state files, keys, or `.env` files | `.gitignore`, tested with decoy files | T-08 | M0 | [In place](../evidence/2026-12-12-github-security-settings.md) |
+| Secret scanning and push protection | Pushing recognizable secrets | GitHub secret scanning | T-08 | M0 | [In place](../evidence/2026-12-12-github-security-settings.md) |
+| Dependency and malware alerts | Known vulnerable or malicious packages | Dependabot alerts | — | M0 | [In place](../evidence/2026-12-12-github-security-settings.md) |
+| Private vulnerability reporting | Public disclosure of security issues | GitHub private vulnerability reporting, `SECURITY.md` | — | M0 | [In place](../evidence/2026-12-12-github-security-settings.md) |
+| Admin host hardening | Credential theft from a lost or stolen host | LUKS2 encryption, Secure Boot, key-only SSH on `ops-01` | T-02 | M0 | [In place](../evidence/2026-12-12-ops-01-hardening.md) |
 | Host firewalls | Unneeded inbound connections to lab hosts | nftables or ufw, managed by Ansible | T-02 | M1 | Planned |
 | Container hardening | Privileged or root containers | Non-root image, dropped capabilities, read-only root filesystem | T-15 | M2 | Planned |
 | SAST | Insecure code patterns | Semgrep | — | M3 | Planned |
