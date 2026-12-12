@@ -21,7 +21,7 @@ Everything below describes the target design. Each capability is marked implemen
 | Observability and incident response | Planned (M8) |
 | Reliability and recovery testing | Planned (M9) |
 
-#### Roadmap
+### Roadmap
 
 Milestone 1, the Linux lab and automation, is next. Each milestone has a tracking issue, and progress is shown on the [milestones page](https://github.com/shahjahanshahid/aws-secure-delivery-platform/milestones).
 
